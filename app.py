@@ -6,8 +6,8 @@ app = Flask(__name__)
 # load the CSV data
 def load_menu_data():
     data = {}
-
-    with open('menu.csv', newline='') as csvfile:
+    menu = 'menu.csv'
+    with open(menu, newline='') as csvfile:
         reader = csv.DictReader(csvfile)
         
         for row in reader:
@@ -53,3 +53,4 @@ def categories():
 
 if __name__ == '__main__':
     app.run(port=5001)
+
